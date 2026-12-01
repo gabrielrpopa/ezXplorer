@@ -1,121 +1,217 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Disclaimer — ezXplorer</title>
-  <style>
-    :root {
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --text: #1e293b;
-      --muted: #64748b;
-      --accent: #0f172a;
-      --border: #e2e8f0;
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ezXplorer Privacy Policy</title>
+<meta name="description" content="Privacy policy for ezXplorer, ezXplorerPlus and ezXplorerPro for Windows and Mac.">
+<style>
+  :root {
+    --bg: #f7f7f5;
+    --surface: #ffffff;
+    --text: #1d1d1f;
+    --muted: #5c5c63;
+    --border: #e2e2de;
+    --accent: #1a7f6b;
+    --plus: #1aad8f;
+    --pro: #c98710;
+    --code-bg: #f0f0ec;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #141416;
+      --surface: #1d1d20;
+      --text: #ececef;
+      --muted: #a2a2aa;
+      --border: #2f2f34;
+      --accent: #4cc9ad;
+      --plus: #3cc7a8;
+      --pro: #e8a93a;
+      --code-bg: #26262a;
     }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-      padding: 2rem 1rem;
-    }
-
-    .container {
-      max-width: 760px;
-      margin: 0 auto;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 2.5rem;
-    }
-
-    header {
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 1.25rem;
-      margin-bottom: 1.75rem;
-    }
-
-    h1 {
-      font-size: 1.85rem;
-      color: var(--accent);
-      margin-bottom: 0.35rem;
-    }
-
-    .meta {
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-
-    h2 {
-      font-size: 1.15rem;
-      color: var(--accent);
-      margin-top: 1.5rem;
-      margin-bottom: 0.5rem;
-    }
-
-    p {
-      margin-bottom: 0.9rem;
-    }
-
-    .notice {
-      background-color: var(--bg);
-      border-left: 4px solid var(--accent);
-      padding: 0.9rem 1rem;
-      border-radius: 4px;
-      margin: 1.25rem 0;
-      font-size: 0.95rem;
-    }
-
-    footer {
-      margin-top: 2rem;
-      padding-top: 1.25rem;
-      border-top: 1px solid var(--border);
-      font-size: 0.875rem;
-      color: var(--muted);
-    }
-
-    a {
-      color: var(--accent);
-    }
-  </style>
+  }
+  :root[data-theme="dark"] {
+    --bg: #141416;
+    --surface: #1d1d20;
+    --text: #ececef;
+    --muted: #a2a2aa;
+    --border: #2f2f34;
+    --accent: #4cc9ad;
+    --plus: #3cc7a8;
+    --pro: #e8a93a;
+    --code-bg: #26262a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 16px 64px; }
+  header { margin-bottom: 32px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.01em; }
+  .meta { color: var(--muted); margin: 0; }
+  .editions { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; padding: 0; list-style: none; }
+  .editions li { border: 1px solid var(--border); background: var(--surface); border-radius: 999px; padding: 2px 12px; font-size: 0.9rem; }
+  .editions .plus { border-color: var(--plus); }
+  .editions .pro { border-color: var(--pro); }
+  .summary { background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 8px; padding: 16px 20px; margin: 0 0 32px; }
+  .summary h2 { margin-top: 0; font-size: 1.1rem; }
+  .summary ul { margin: 0; padding-left: 20px; }
+  h2 { font-size: 1.3rem; margin: 40px 0 8px; line-height: 1.3; }
+  h3 { font-size: 1.05rem; margin: 24px 0 4px; }
+  p, ul { margin: 0 0 12px; }
+  li { margin-bottom: 6px; }
+  code { font-family: "Cascadia Mono", Consolas, monospace; font-size: 0.88em; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
+  .tag { display: inline-block; font-size: 0.75rem; font-weight: 600; border-radius: 4px; padding: 0 6px; margin-left: 4px; vertical-align: 2px; color: #fff; }
+  .tag.plus { background: var(--plus); }
+  .tag.pro { background: var(--pro); }
+  .table-wrap { overflow-x: auto; margin: 0 0 12px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.95rem; background: var(--surface); }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border: 1px solid var(--border); }
+  th { font-weight: 600; }
+  a { color: var(--accent); }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
+  @media print {
+    :root, :root[data-theme="dark"] { --bg: #ffffff; --surface: #ffffff; --text: #000000; --muted: #444444; --border: #cccccc; --accent: #0b5f50; --code-bg: #f2f2f2; }
+    body { font-size: 11pt; }
+    main { max-width: none; padding: 0; }
+    h2, h3 { break-after: avoid; }
+    tr, .summary { break-inside: avoid; }
+    a { color: var(--accent); }
+  }
+  @page { margin: 18mm 16mm; }
+  .placeholder { background: #fff3b0; color: #1d1d1f; padding: 0 4px; border-radius: 3px; }
+</style>
 </head>
 <body>
-  <main class="container">
-    <header>
-      <h1>Privacy Disclaimer</h1>
-      <p class="meta">Effective Date: Nov 25, 2026 &middot; ezXplorer</p>
-    </header>
+<main>
+  <header>
+    <h1>ezXplorer Privacy Policy</h1>
+    <p class="meta">Effective 1 December 2026 · Applies to the Windows and Mac apps</p>
+    <ul class="editions" aria-label="Editions covered">
+      <li>ezXplorer</li>
+      <li class="plus">ezXplorerPlus</li>
+      <li class="pro">ezXplorerPro</li>
+    </ul>
+  </header>
 
-    <div class="notice">
-      <strong>General Disclaimer:</strong> .
-    </div>
+  <section class="summary" aria-labelledby="summary">
+    <h2 id="summary">In short</h2>
+    <ul>
+      <li>We do not collect any personal data. The apps have no accounts, no analytics, no advertising and no tracking, and they do not send anything to us.</li>
+      <li>Your settings and history are stored only on your computer. Passwords, keys and tokens you save are protected by Windows Data Protection on Windows and by the Keychain on a Mac.</li>
+      <li>Data leaves your computer only when you use a feature that connects somewhere you chose: your mail server, a remote server, another computer, the Microsoft Store or Mac App Store, or (in ezXplorerPro) an AI service you set up with your own key.</li>
+    </ul>
+  </section>
 
-    <h2>1. Information We Collect</h2>
-    <p>
-       <strong>We do not collect any information via the app</strong>, .
-    </p>
+  <h2>Who we are and what this covers</h2>
+  <p>This policy covers ezXplorer, ezXplorerPlus and ezXplorerPro for Windows and for Mac (together "the apps"), published by Gabriel Popa ("we"). ezXplorer is a dual-pane file manager; ezXplorerPlus adds mail, devices, network sharing and an activity history; ezXplorerPro adds scheduled backups, remote protocols and an AI assistant. Features marked <span class="tag plus">PLUS</span> exist in ezXplorerPlus and ezXplorerPro, and features marked <span class="tag pro">PRO</span> only in ezXplorerPro. The Windows and Mac apps handle your data the same way; the sections below describe Windows, and <a href="#mac">On a Mac</a> lists where the Mac apps differ.</p>
 
-    <h2>2. Your Rights and Choices</h2>
-    <p>
-      No strings attached using this app.
-    </p>
+  <h2>What we do not collect</h2>
+  <p>We do not operate any server that the apps report to. The apps contain no analytics, telemetry, crash reporting, advertising or tracking code, and they do not require an account. We never receive your files, file names, folder contents, messages, passwords or usage information.</p>
 
-    <h2>5. Contact Us</h2>
-    <p>
-      If you have questions you can contact me at gabriel.r.popa@gmail.com </a>.
-    </p>
+  <h2>Data stored on your computer</h2>
+  <p>On Windows, the apps keep their data in your Windows user profile, in a folder for each edition (<code>%LOCALAPPDATA%\ezXplorer\Core</code>, <code>\Plus</code> or <code>\Pro</code>). When the app is installed from the Microsoft Store, Windows keeps this data in the app's own storage and removes it when you uninstall the app. Nothing in it is sent anywhere by the apps.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>What</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td>Settings: layout, theme and favourite folders</td><td>To restore the app the way you left it.</td></tr>
+        <tr><td>Activity history <span class="tag plus">PLUS</span>: file actions such as copy, move, rename and delete, with the file paths involved</td><td>So you can review and undo your own actions in the Organizer.</td></tr>
+        <tr><td>Mail account settings <span class="tag plus">PLUS</span>: server names, user names and, if you choose, passwords</td><td>To connect to the mail accounts you add.</td></tr>
+        <tr><td>Trusted devices for ezXplorer Link <span class="tag plus">PLUS</span></td><td>To remember the Macs and PCs you allowed to connect.</td></tr>
+        <tr><td>Backup jobs, run history and backup passwords <span class="tag pro">PRO</span></td><td>To run the backups you schedule and to restore them.</td></tr>
+        <tr><td>Saved remote servers and 2FA authenticator accounts <span class="tag pro">PRO</span></td><td>To reconnect to the servers you use and to show your one-time codes.</td></tr>
+        <tr><td>AI assistant settings and API keys <span class="tag pro">PRO</span></td><td>To use the AI service you set up.</td></tr>
+        <tr><td>Free trial start date and licence status <span class="tag plus">PLUS</span></td><td>To run the built-in free trial.</td></tr>
+        <tr><td>An error log</td><td>To help you (or us, if you send it to us) understand a problem. It stays on your PC.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Passwords, private keys, API keys, access tokens and 2FA secrets that you choose to save are encrypted with Windows Data Protection, so only your Windows account on that PC can read them. Encrypted backups (<code>.ezbak</code> files) use AES-256 with a password you choose; we cannot recover a lost password.</p>
 
-    <footer>
-      &copy; 2026 ezXplorer. All rights reserved.
-    </footer>
-  </main>
+  <h2>When data leaves your computer</h2>
+  <p>The apps connect to other computers only when you use a feature that needs it, and only to the places you choose.</p>
+
+  <h3>Servers and devices you connect to</h3>
+  <ul>
+    <li><strong>Mail</strong> <span class="tag plus">PLUS</span>: the apps talk directly to the mail servers you add (IMAP, POP3, SMTP) to read, send and back up your messages.</li>
+    <li><strong>ezXplorer Link</strong> <span class="tag plus">PLUS</span>: files are shared directly between your computers over your network, end-to-end encrypted. A new device needs a PIN and your approval.</li>
+    <li><strong>Network shares</strong> <span class="tag plus">PLUS</span>: Windows file shares you open are accessed through Windows, the same way File Explorer does.</li>
+    <li><strong>Wi-Fi Drop</strong> <span class="tag plus">PLUS</span>: while you have it open, a phone on your local network can send files to your PC through a small web page served by the app.</li>
+    <li><strong>Phones and cameras over USB</strong> <span class="tag plus">PLUS</span>: the apps read photos and videos through Windows. Phone backups only read from the phone.</li>
+    <li><strong>Remote Protocols and remote backups</strong> <span class="tag pro">PRO</span>: the apps connect directly to the servers and storage accounts you set up (for example SFTP, FTP, WebDAV, Amazon S3, Azure Blob Storage or AS2 partners) to browse, transfer and back up files.</li>
+    <li><strong>Backup Server</strong> <span class="tag pro">PRO</span>: if you turn it on, other computers you give an access token to can send encrypted backups to your PC over your network.</li>
+  </ul>
+  <p>What those services do with your data is governed by their own terms and privacy policies, not this one.</p>
+
+  <h3>AI assistant <span class="tag pro">PRO</span></h3>
+  <p>The AI assistant is optional and off until you set it up. You choose the service:</p>
+  <ul>
+    <li><strong>Local AI</strong> (Ollama or LM Studio on your PC): nothing leaves your PC.</li>
+    <li><strong>Anthropic Claude, Google Gemini or OpenAI ChatGPT</strong>, using your own API key: before the first use, the app asks for your consent. After that, your requests are sent directly to that company, together with the folder listings, file names and file contents the assistant reads to answer them. Their handling of that data is governed by your agreement with them and their privacy policies.</li>
+  </ul>
+  <p><strong>Voice:</strong> on Windows, if you use the microphone, speech is recognised by Windows speech recognition, which works under your Windows privacy settings (Settings › Privacy &amp; security › Speech). If that is turned off, short voice recordings are sent to Google Gemini or OpenAI for transcription, using your own key. Replies are read aloud by Windows on your PC.</p>
+
+  <h3>Microsoft Store (Windows)</h3>
+  <p>Subscriptions and purchases are handled entirely by the Microsoft Store. The apps only ask Windows whether your licence is active; they never see your payment details. Microsoft's handling of that data is described in the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a>.</p>
+
+  <h3>Cloud drives <span class="tag plus">PLUS</span></h3>
+  <p>The apps can show the folders of OneDrive, Google Drive, Dropbox, iCloud for Windows and Box if those apps are installed. Syncing is done by those apps, not by ezXplorer.</p>
+
+  <h2>Permissions the apps use on Windows</h2>
+  <ul>
+    <li><strong>Full access to your files</strong>, because the apps are file managers.</li>
+    <li><strong>Internet and local network</strong>, used only for the connection features described above.</li>
+    <li><strong>Microphone</strong> <span class="tag pro">PRO</span>, used only while you are speaking to the AI assistant.</li>
+  </ul>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li>You can use the apps without any connection feature; file management works entirely offline.</li>
+    <li>You decide which accounts, servers, devices and AI services the apps connect to, and you can remove them in the apps at any time. Removing an account also removes its saved password.</li>
+    <li>On Windows, to delete all app data, uninstall the app. If you run a copy that was not installed from the Microsoft Store, delete the edition's folder under <code>%LOCALAPPDATA%\ezXplorer</code>. Files, backups and exports you saved elsewhere are yours and are not removed.</li>
+  </ul>
+
+  <h2 id="mac">On a Mac</h2>
+  <p>The Mac apps follow the same rules: no accounts, no analytics, no advertising, no tracking, and nothing is sent to us. These are the differences from Windows.</p>
+  <h3>App Sandbox and file access</h3>
+  <p>The Mac apps run in Apple's App Sandbox. They can open only the folders you choose (macOS remembers your choice), plus your Downloads, Pictures, Music and Movies folders.</p>
+  <h3>Where data is stored</h3>
+  <ul>
+    <li>Settings are kept in the app's macOS preferences, separately for each edition.</li>
+    <li>The activity history <span class="tag plus">PLUS</span> is kept in the app's Application Support folder, with a safety copy in its Caches folder. You can choose to keep an extra copy in a folder of your own.</li>
+    <li>Passwords, API keys, backup passwords and server secrets you save are kept in your macOS Keychain. Removing an account or server in the app also removes its Keychain entry.</li>
+  </ul>
+  <h3>Network</h3>
+  <ul>
+    <li>ezXplorer (the free edition) on a Mac has no network access at all.</li>
+    <li>ezXplorerPlus and ezXplorerPro use your local network to find nearby Macs, paired iPhones, file shares and Backup Servers. macOS asks for your permission first.</li>
+  </ul>
+  <h3>Camera <span class="tag plus">PLUS</span></h3>
+  <p>The camera permission is used only to show the screen of an iPhone connected by USB inside a pane. That picture stays on your Mac.</p>
+  <h3>Voice <span class="tag pro">PRO</span></h3>
+  <p>Speech is recognised by Apple's speech recognition. If you choose on-device recognition and your Mac supports it, speech stays on your Mac; otherwise Apple processes it under your Siri &amp; Dictation settings, as described in <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. If Siri &amp; Dictation is turned off, short voice recordings are sent to Google Gemini or OpenAI for transcription, using your own key. Replies are spoken by macOS on your Mac.</p>
+  <h3>Purchases</h3>
+  <p>Subscriptions and purchases are handled entirely by the Mac App Store. The apps only ask the App Store whether your subscription or purchase is active; they never see your payment details.</p>
+  <h3>Deleting your data</h3>
+  <p>Remove your accounts and saved servers in the app to delete their Keychain entries, then delete the app. Any data left behind is in your user Library, in the app's container folder (for example <code>~/Library/Containers/com.ezXplorerPro</code>), and can be deleted there. Files, backups and exports you saved elsewhere are yours and are not removed.</p>
+
+  <h2>Children</h2>
+  <p>The apps are general-purpose tools and are not directed at children. We do not knowingly collect information from anyone, including children.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If we change this policy, we will update this page and its effective date. If a future version of the apps starts handling data differently, the policy will say so before that version is released.</p>
+
+  <h2>Contact and support</h2>
+  <p>Questions about this policy or the apps' privacy: <a href="mailto:gabriel.r.popa@gmail.com">gabriel.r.popa@gmail.com</a></p>
+  <p>This is also the support email for ezXplorer, ezXplorerPlus and ezXplorerPro on Windows and Mac: write to it for help with the apps, to report a problem or to send feedback.</p>
+
+  <footer>
+    <p>ezXplorer, ezXplorerPlus and ezXplorerPro for Windows and Mac · Privacy Policy · Effective 1 December 2026</p>
+  </footer>
+</main>
 </body>
 </html>
